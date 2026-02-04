@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Corner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Roboto", sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            transition: background-image 1s ease-in-out;
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+
+        /* Description */
+        .description {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 20px 40px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .description h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .description h1 i {
+            font-size: 2rem;
+            color: rgb(147, 95, 237);
+        }
+
+        .description h2 strong {
+            color: rgb(147, 95, 237);
+        }
+
+        /* Horizontal Menu */
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        .menu a {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 15px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #042331;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu a:hover {
+            transform: scale(1.1);
+            background: rgb(147, 95, 237);
+            color: white;
+            box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Description -->
+    <div class="description">
+        <h1><i class="fas fa-home"></i> Cozy Corner</h1>
+        <h2>Making <strong>quality</strong> is the <strong>best</strong> thing in our work.</h2>
+        <p>We make our products for your convenience,
+            so we build a bridge of trust with you.</p>
+    </div>
+
+    <!-- Horizontal Menu -->
+    <div class="menu">
+        <!-- <a href="home.html"><i class="fa fa-home"></i> Home</a> -->
+        <a href="alogin.html"><i class="fas fa-address-book"></i> Admin</a>
+        <a href="ulogin.html"><i class="fas fa-user-alt"></i> User</a>
+        <a href="contact.html"><i class="fas fa-phone-square"></i> Contact Us</a>
+    </div>
+
+    <script>
+        const images = [
+            "https://wallpapers.com/images/hd/minimalist-living-room-interior-design-6iijp2aqy7v5jxf4.jpg",
+            "https://c4.wallpaperflare.com/wallpaper/973/1004/995/interior-design-room-carpets-couch-wallpaper-preview.jpg",
+            "https://png.pngtree.com/thumb_back/fh260/background/20230610/pngtree-living-room-interior-design-image_2935092.jpg",
+            "https://hdwallpaperim.com/wp-content/uploads/2017/08/25/121509-interiors-interior_design-indoors.jpg",
+            "https://www.decoraid.com/wp-content/uploads/2021/04/modern-art-display-interior-design-2500x1667.jpeg"
+        ];
+
+        let index = 0;
+        function changeBackground() {
+            document.body.style.backgroundImage = `url(${images[index]})`;
+            index = (index + 1) % images.length;
+        }
+
+        changeBackground();
+        setInterval(changeBackground, 3000);
+    </script>
+
+</body>
+
+</html>

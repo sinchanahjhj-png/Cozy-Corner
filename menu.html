@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Page</title>
+  <style>
+    /* Reset & font */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: url('https://images.livspace-cdn.com/w:3840/plain/https://d3gq2merok8n5r.cloudfront.net/abhinav/ond-1634120396-Obfdc/1-2025-1736068988-NDPD1/jas-1751884202-slYBH/wd-1753688939-cGu4L/wd-1-1753688950-PlCD8.jpg') 
+        no-repeat center/cover;
+      transition: background-image 1s ease-in-out;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: center;
+      padding: 40px 0 20px 0;
+    }
+
+    /* Menu list */
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    .nav-links li {
+      position: relative;
+    }
+
+    /* Menu buttons */
+    .nav-links li a {
+      background: white;
+      color: #042331;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      display: block;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      background: rgb(147, 95, 237);
+      color: white;
+      transform: scale(1.05);
+    }
+
+    /* Dropdown menu */
+    .nav-links li .content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: white;
+      border-radius: 8px;
+      min-width: 160px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+      z-index: 999;
+    }
+
+    .nav-links li .content a {
+      padding: 10px;
+      display: block;
+      color: #042331;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .nav-links li .content a:hover {
+      background: rgb(147, 95, 237);
+      color: white;
+    }
+
+    /* Show dropdown on hover */
+    .nav-links li:hover .content {
+      display: block;
+    }
+
+    /* Center content vertically & horizontally */
+    .home {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Cloud shape styling */
+    .home .content {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 40px 60px;
+      border-radius: 100px 100px 140px 120px / 80px 100px 120px 100px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      backdrop-filter: blur(8px);
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .home h1 strong {
+      color: rgb(147, 95, 237);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li>
+          <a href="#">Menu</a>
+          <div class="content">
+            <a href="pro.html">Products</a>
+            <a href="design.html">Designs</a>
+            <a href="newar.php">New Arrivals</a>
+          </div>
+        </li>
+        <li><a href="order.php">Orders</a></li>
+        <li><a href="ulogin.html">Back</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="content">
+      <h1>Welcome to Your <strong>Dream Heaven</strong> </h1><br>
+      <h4>
+        Step into a world where comfort embraces creativity —<br>
+        where every corner hums with warmth and light.<br>
+        At <strong>Ambience</strong>, we don’t just design spaces,<br>
+        we breathe life into your <em>dreams of home</em>.
+      </h4>
+    </div>
+  </section>
+
+  <script>
+    const images = [
+      "https://images-cdn.ubuy.co.in/67a7c6da09eae0582c5267fc-dove-green-forest-wall-mural-3d-nature.jpg",
+      "https://thumbs.dreamstime.com/b/d-modern-art-mural-landscape-wallpaper-trees-waves-sun-stones-birds-light-white-background-home-decorat-decoration-237878570.jpg",
+      "https://static.vecteezy.com/system/resources/previews/023/132/586/non_2x/stylish-interior-design-of-living-room-with-modern-mint-sofa-wooden-console-cube-coffee-table-lamp-plant-mock-up-poster-frame-decoration-and-elegant-accessories-in-home-decor-ai-generated-photo.jpg",
+      "https://www.shutterstock.com/image-illustration/living-room-leather-armchair-on-600nw-2476544255.jpg"
+    ];
+
+    let index = 0;
+    setInterval(() => {
+      index = (index + 1) % images.length;
+      document.body.style.backgroundImage = `url('${images[index]}')`;
+    }, 2000);
+  </script>
+</body>
+</html>

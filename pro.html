@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Menu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start; /* Align items to top */
+      color: white;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background-image: url('https://image.made-in-china.com/2f0j00IZFTRdozCLUS/DIY-3D-Wallpaper-Modern-Home-Wall-TV-Background-Bedroom-Living-Room-Decor.webp');
+      background-size: cover;
+      background-position: center;
+      padding-top: 40px; /* space from top */
+    }
+
+    .product-menu {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header container for top line */
+    .header-container {
+      width: 80%;
+      max-width: 800px;
+      display: flex;
+      justify-content: center; /* center heading */
+      align-items: center;
+      position: relative;
+      margin-bottom: 40px;
+    }
+
+    /* Move Back button to top-right on same line */
+    #wrongMarkBtn {
+      position: absolute;
+      right: 0;
+      background-color: #ff5722;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    #wrongMarkBtn:hover { background-color: #e64a19; }
+
+    .product-menu h1 {
+      color: black;
+      font-size: 36px;
+    }
+
+    /* Category Buttons: Sky blue background with white text */
+    .category-btn {
+      background-color: #87CEEB; /* Sky blue */
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 18px;
+      margin: 10px;
+      transition: background-color 0.3s ease;
+    }
+
+    .category-btn:hover {
+      background-color: #00BFFF; /* Darker sky blue on hover */
+    }
+  </style>
+</head>
+<body>
+  <div class="product-menu">
+    <div class="header-container">
+      <h1>Our Product Menu</h1>
+      <button id="wrongMarkBtn" onclick="window.location.href='menu.html'">Back</button>
+    </div>
+
+    <div class="container">
+      <button id="Chairs" class="category-btn">Chairs</button>
+      <button id="Sofa" class="category-btn">Sofa</button>
+      <button id="DiningTable" class="category-btn">Dining Table</button>
+      <button id="Bed" class="category-btn">Bed</button>
+      <button id="Tables" class="category-btn">Tables</button>
+    </div>
+  </div>
+
+  <script>
+    const categories = ['Chairs', 'Sofa', 'DiningTable', 'Bed', 'Tables'];
+    categories.forEach(cat => {
+      document.getElementById(cat).addEventListener('click', function () {
+        window.location.href = `products.php?category=${cat}`;
+      });
+    });
+  </script>
+</body>
+</html>

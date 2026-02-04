@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Cozy Corner</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    /* === RESET === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* PAGE WRAPPER */
+    .page-wrapper {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px 60px;
+      max-width: 850px;
+      width: 90%;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* HEADER WITH SIDE FLOWERS */
+    .about-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      margin-bottom: 15px;
+    }
+
+    .about-header .side-flower {
+      width: 180px;   /* larger width */
+      height: 180px;  /* larger height */
+      object-fit: contain;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      color: #222;
+      letter-spacing: 2px;
+    }
+
+    .tagline {
+      font-style: italic;
+      color: #444;
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .tagline::before,
+    .tagline::after {
+      content: "❦";
+      color: #c39b77;
+      margin: 0 8px;
+    }
+
+    .about p {
+      line-height: 1.8;
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      color: #1f1f1f;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: #c39b77;
+      font-weight: 500;
+    }
+
+    a:hover {
+      color: #a17652;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      font-size: 1.05rem;
+      color: #444;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .about-header {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .about-header .side-flower {
+        width: 120px;
+        height: 120px;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      .tagline {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <section class="about">
+      <div class="about-header">
+        <img src="https://i.pinimg.com/236x/bc/03/5c/bc035ce47dbc852369bd956ef8b6e311.jpg" alt="Left Flower" class="side-flower">
+        <h1><strong>C</strong>ozy <strong>C</strong>orner</h1>
+        <img src="https://edwardgeorgelondon.com/wp-content/uploads/2024/11/Sunlit-college-apartment-with-reading-nooks-cozy-bean-bag-chair-and-cozy-coffee-corner-reading-nooks-setup-683x1024.webp" alt="Right Flower" class="side-flower">
+      </div>
+      <p class="tagline">Where design blooms into life.</p>
+      <p>At Cozy Corner, we craft spaces that inspire and delight. From cozy corners to grand living areas, every design is infused with elegance, warmth, and personal touch.</p>
+    </section>
+
+    <section class="contact-info">
+      <h2>Let’s Connect</h2>
+      <p><strong>Phone:</strong> <a href="tel:+917259988953">+91 7259988953</a></p>
+      <p><strong>Email:</strong> 
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cozycorner@gmail.com&su=Inquiry%20from%20Website&body=Hello%20Cozy%20Corner,%0AI%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank">
+          cozycorner929@gmail.com
+        </a>
+      </p>
+      <!-- <p><strong>Office:</strong> 23 Harmony Avenue, Indiranagar, Bengaluru, India</p> -->
+    </section>
+  </div>
+</body>
+</html>

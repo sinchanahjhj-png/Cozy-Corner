@@ -1,0 +1,6 @@
+2025-10-29 02:26:34 => {"status_code":999,"message":"You need to complete one transaction of 100 INR or more before using API route."}
+2025-10-29 02:29:36 => Response: {"status_code":999,"message":"You need to complete one transaction of 100 INR or more before using API route."} Error: 
+2025-10-29 07:56:00 => Response: {"status_code":999,"message":"You need to complete one transaction of 100 INR or more before using API route."} Error: 
+2025-10-29 07:56:01 => Response: {"status_code":999,"message":"You need to complete one transaction of 100 INR or more before using API route."} Error: 
+2025-10-29 21:22:36 => Response: {"status_code":999,"message":"You need to complete one transaction of 100 INR or more before using API route."} Error: 
+2025-10-29 21:22:37 => Response: {"status_code":999,"message":"You need to complete one transaction of 100 INR or more before using API route."} Error: 
